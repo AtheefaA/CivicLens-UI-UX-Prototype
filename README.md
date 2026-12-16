@@ -229,8 +229,8 @@ A consistent, reusable component library keeps the prototype cohesive and easy t
 
 | Resource | Link |
 |---|---|
-| 🎨 Figma Design File | `https://www.figma.com/design/J5M4Zuxdco6bzn3pWbRiYk/CivicLens?node-id=0-1&t=xmoCsn8HWuJdSPWr-1` |
-| ▶️ Interactive Prototype | `https://www.figma.com/proto/J5M4Zuxdco6bzn3pWbRiYk/CivicLens?node-id=2-347&p=f&t=RGloqsD5CZnjvFkl-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A347` |
+| 🎨 Figma Design File | https://www.figma.com/design/J5M4Zuxdco6bzn3pWbRiYk/CivicLens?node-id=0-1&t=xmoCsn8HWuJdSPWr-1 |
+| ▶️ Interactive Prototype | https://www.figma.com/proto/J5M4Zuxdco6bzn3pWbRiYk/CivicLens?node-id=2-347&p=f&t=RGloqsD5CZnjvFkl-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A347 |
 
 
 ## 🧰 Tools & Technologies
