@@ -303,28 +303,8 @@ CivicLens/
 
 ---
 
-## 🤝 Contributing
-
-Feedback on the design is very welcome. Please open an issue with:
-
-1. The screen or flow you are commenting on
-2. What felt confusing or could be improved
-3. A suggested alternative, if you have one
-
----
-
 ## 👨‍💻 Author
 
 **Sajarath Atheefa A**
 
 ---
-
-## 📄 License
-
-This project is shared for portfolio and educational purposes. Replace this section with your preferred license (for example, MIT or CC BY-NC 4.0).
-
-<div align="center">
-
-**Made with 💙 to make cities more responsive.**
-
-</div>
